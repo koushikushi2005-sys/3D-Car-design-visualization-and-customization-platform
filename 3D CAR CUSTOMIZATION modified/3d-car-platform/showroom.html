@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Showroom - 3D Car Platform</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="top-nav">
+    <div class="nav-brand">🚗 3D Car Platform</div>
+    <div class="nav-links">
+      <a href="index.html" class="nav-btn">🏪 Gallery</a>
+      <a href="showroom.html" class="nav-btn active">🏢 Showroom</a>
+      <a href="login.html" class="nav-btn">Logout</a>
+    </div>
+  </div>
+
+  <div id="showroom-panel" class="side-panel open">
+    <h2 class="panel-title">🏢 My Showroom</h2>
+    <button class="btn btn-primary" id="add-to-showroom-btn">+ Browse Gallery to Add Cars</button>
+    <div class="car-grid" id="showroom-grid"></div>
+  </div>
+
+  <script type="module" src="./showroom.js"></script>
+</body>
+</html>

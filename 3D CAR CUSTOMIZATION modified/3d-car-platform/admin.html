@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Admin - 3D Car Platform</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="top-nav">
+    <div class="nav-brand">🚗 3D Car Platform</div>
+    <div class="nav-links">
+      <a href="index.html" class="nav-btn">🏪 Gallery</a>
+      <a href="admin.html" class="nav-btn active">👑 Admin</a>
+      <a href="login.html" class="nav-btn">Logout</a>
+    </div>
+  </div>
+
+  <div id="admin-panel" class="side-panel open">
+    <div class="panel-header">
+      <h2 class="panel-title">👑 Admin Panel</h2>
+    </div>
+
+    <div class="upload-zone" id="upload-zone">
+      <div class="upload-icon">📁</div>
+      <div class="upload-text">
+        <strong>Drag & Drop .glb file</strong><br> or click to browse
+      </div>
+      <input type="file" id="file-input" accept=".glb,.gltf" style="display:none" />
+    </div>
+
+    <form id="car-form">
+      <input type="text" class="form-input" id="car-name" placeholder="Car Name *" required />
+      <input type="text" class="form-input" id="car-brand" placeholder="Brand" />
+      <input type="number" class="form-input" id="car-year" placeholder="Year" />
+      <select class="form-select" id="car-category">
+        <option value="new">New</option>
+        <option value="second-hand">Second Hand</option>
+      </select>
+      <input type="number" class="form-input" id="car-price" placeholder="Price (USD)" />
+      <button type="submit" class="btn btn-primary" id="upload-btn" disabled>Upload Car</button>
+    </form>
+
+    <div id="admin-car-list"></div>
+  </div>
+
+  <script type="module" src="./admin.js"></script>
+</body>
+</html>

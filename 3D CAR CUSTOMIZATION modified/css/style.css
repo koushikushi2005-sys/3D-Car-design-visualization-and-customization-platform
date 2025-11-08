@@ -1,0 +1,138 @@
+/* -------- Global Reset -------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* -------- Background -------- */
+body {
+  background: radial-gradient(circle at top, #050505, #111);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: #fff;
+}
+
+/* -------- Modal Container -------- */
+#auth-modal {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+/* -------- Login Card -------- */
+.auth-container {
+  background: rgba(20, 20, 20, 0.8);
+  padding: 40px 35px;
+  width: 370px;
+  border-radius: 14px;
+  box-shadow: 0 0 25px rgba(0, 200, 255, 0.3);
+  backdrop-filter: blur(12px);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.auth-container:hover {
+  transform: translateY(-4px);
+}
+
+/* -------- Title -------- */
+.auth-container h2 {
+  margin-bottom: 25px;
+  font-size: 1.4rem;
+  color: #00e6ff;
+  font-weight: 600;
+  text-shadow: 0 0 10px rgba(0, 230, 255, 0.5);
+}
+
+/* -------- Input Fields -------- */
+.auth-input,
+.auth-select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 14px;
+  border-radius: 8px;
+  background: #1b1b1b;
+  border: 1px solid #333;
+  color: #eee;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border 0.3s;
+}
+
+.auth-input:focus,
+.auth-select:focus {
+  border: 1px solid #00e6ff;
+}
+
+/* -------- Hidden Fields for Showroom -------- */
+#showroom-fields {
+  display: none;
+}
+
+/* -------- Buttons -------- */
+.auth-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  margin-top: 5px;
+  transition: 0.3s;
+}
+
+/* Primary Login Button */
+.auth-btn-primary {
+  background: #00e6ff;
+  color: #000;
+}
+
+.auth-btn-primary:hover {
+  background: #00bcd4;
+}
+
+/* Secondary Signup Button */
+.auth-btn-secondary {
+  background: #222;
+  color: #fff;
+  border: 1px solid #00e6ff;
+}
+
+.auth-btn-secondary:hover {
+  background: #00e6ff;
+  color: #000;
+}
+
+/* -------- Message -------- */
+.auth-message {
+  margin-top: 12px;
+  font-size: 0.9rem;
+  color: #ff7b7b;
+}
+
+/* -------- Skip Link -------- */
+.auth-close {
+  display: inline-block;
+  margin-top: 18px;
+  font-size: 0.9rem;
+  color: #00e6ff;
+  text-decoration: none;
+}
+
+.auth-close:hover {
+  text-decoration: underline;
+}
+
+/* -------- Responsive -------- */
+@media (max-width: 450px) {
+  .auth-container {
+    width: 90%;
+    padding: 25px;
+  }
+}
